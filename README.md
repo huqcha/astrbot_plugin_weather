@@ -1,0 +1,2 @@
+# astrbot_plugin_weather
+minimax写的和风天气天气查询插件
