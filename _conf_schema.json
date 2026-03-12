@@ -1,0 +1,15 @@
+{
+  "apihost": {
+    "description": "和风天气API域名",
+    "type": "string",
+    "hint": "例如: api.qweather.com",
+    "default": "api.qweather.com",
+    "obvious_hint": true
+  },
+  "apikey": {
+    "description": "和风天气API Key",
+    "type": "string",
+    "hint": "在和风天气控制台获取",
+    "obvious_hint": true
+  }
+}
